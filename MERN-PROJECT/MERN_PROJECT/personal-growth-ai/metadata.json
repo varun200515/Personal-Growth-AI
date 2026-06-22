@@ -1,0 +1,6 @@
+{
+  "name": "Personal Growth AI",
+  "description": "Your ultimate personal AI mentor. Features a custom Claude-styled UI with a Personal Finance Coach, Career & Resume Builder with ATS scoring, Diet & Health tracker, physical workout tracker, food calorie analyzer, and an interactive AI suggestions chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
